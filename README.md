@@ -49,3 +49,10 @@ src/arm/sim_to_real.py   digital twin, calibration, domain randomisation
 tests/test_arm.py
 main.py                  demo
 ```
+
+## Figures
+
+![Arm kinematics](images/arm-kinematics.svg)
+
+![Pick-and-place trajectory](images/pick-place-trajectory.svg)
+
