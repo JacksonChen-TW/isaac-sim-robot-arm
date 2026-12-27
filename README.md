@@ -4,6 +4,10 @@ Robot-arm work built around NVIDIA Isaac Sim: a digital twin of the arm
 for trajectory validation, teleoperation with trajectory recording, and
 pick-and-place task planning that transfers from simulation to hardware.
 
+![Arm kinematics](images/arm-kinematics.svg)
+
+![Pick-and-place trajectory](images/pick-place-trajectory.svg)
+
 ## What is here
 
 - **Kinematics** (`kinematics.py`) — planar 3-link working model of the
@@ -49,10 +53,3 @@ src/arm/sim_to_real.py   digital twin, calibration, domain randomisation
 tests/test_arm.py
 main.py                  demo
 ```
-
-## Figures
-
-![Arm kinematics](images/arm-kinematics.svg)
-
-![Pick-and-place trajectory](images/pick-place-trajectory.svg)
-
