@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-label="Robot arm kinematics">
+<title>Robot arm kinematics</title>
+<rect width="1000" height="660" fill="#F7F3E8"/>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#14332E} .t{font-size:34px;font-weight:700} .s{font-size:18px;fill:#64748B} .b{font-size:19px;font-weight:600} .n{font-size:16px} .sm{font-size:14px;fill:#64748B}</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#0F766E"/></marker></defs>
+<text x="60" y="70" class="t">Robot Arm — Kinematics</text>
+<text x="60" y="105" class="s">3-link FK / analytic IK · joint limits · quintic trajectory</text>
+<line x1="150" y1="540" x2="900" y2="540" stroke="#64748B" stroke-width="3"/>
+<line x1="220" y1="540" x2="420" y2="330" stroke="#0F766E" stroke-width="20" stroke-linecap="round"/><line x1="420" y1="330" x2="650" y2="410" stroke="#2563EB" stroke-width="20" stroke-linecap="round"/><line x1="650" y1="410" x2="800" y2="250" stroke="#7C3AED" stroke-width="20" stroke-linecap="round"/><circle cx="220" cy="540" r="30" fill="white" stroke="#14332E" stroke-width="7"/><text x="258" y="522" class="b">base</text><circle cx="420" cy="330" r="24" fill="white" stroke="#14332E" stroke-width="7"/><text x="458" y="312" class="b">θ1</text><circle cx="650" cy="410" r="24" fill="white" stroke="#14332E" stroke-width="7"/><text x="688" y="392" class="b">θ2</text><circle cx="800" cy="250" r="24" fill="white" stroke="#14332E" stroke-width="7"/><text x="838" y="232" class="b">TCP</text><path d="M300 540 A80 80 0 0 0 275 480" fill="none" stroke="#F59E0B" stroke-width="5"/><text x="300" y="500" class="n">θ1</text><rect x="150" y="540" width="140" height="28" fill="#14332E"/><text x="60" y="620" class="s">FK: TCP from joint angles · IK: elbow-up / elbow-down solutions, limit-checked</text>
+</svg>
